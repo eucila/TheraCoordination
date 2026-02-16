@@ -1,0 +1,78 @@
+# =========================
+# Unity Generated Folders
+# =========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+
+# Unity auto-generated VS / Rider
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =========================
+# Unity Cache / Debug
+# =========================
+sysinfo.txt
+*.stackdump
+
+# Crashlytics
+crashlytics-build.properties
+
+# =========================
+# Builds (important!)
+# =========================
+*.apk
+*.aab
+*.ipa
+*.unitypackage
+*.app
+*.exe
+
+# =========================
+# Addressables / Bundles
+# =========================
+ServerData/
+StreamingAssets/aa/
+
+# =========================
+# IL2CPP
+# =========================
+il2cppOutput/
+
+# =========================
+# Rider
+# =========================
+.idea/
+
+# =========================
+# Large binary formats (opcional)
+# =========================
+*.wav
+*.psd
+*.fbx
+*.mp4
+*.zip

@@ -1,0 +1,10 @@
+# ninja log v5
+44	4340	7861607248247208	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	eba775f229d3280d
+56	4356	7861607248383205	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	757aed4f75bc33e6
+11	4360	7861607248615033	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	fbbdf7c8c055186f
+68	4378	7861607248803212	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	daf1b6ec4bab4598
+21	4456	7861607249692249	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	4d9f77c5905a7cc9
+83	4718	7861607252466036	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	d75c3c5652339b63
+34	4859	7861607253890243	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	cce29f450f750fa4
+1	5012	7861607255380104	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	758cb4cb5f31fcd3
+5013	5282	7861607258150050	C:/Users/TIGER GAMER/TheraCoordination/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/6k3q6h2c/obj/arm64-v8a/libgame.so	ac5b01233e3e3afe
