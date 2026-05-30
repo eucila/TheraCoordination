@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using System.Collections;
 
 public class ControladorDashboard : MonoBehaviour
 {
@@ -34,6 +35,18 @@ public class ControladorDashboard : MonoBehaviour
             if (gerenciadorPontos != null)
             {
                 gerenciadorPontos.AtualizarDashboard();
+
+                SalvarScore salvador = FindObjectOfType<SalvarScore>();
+                if (salvador != null)
+                {
+                    salvador.SalvarTodosDados(
+                        "Paciente Teste",
+                        gerenciadorPontos.blocosColocados,
+                        gerenciadorPontos.blocosAcertados,
+                        gerenciadorPontos.precisaoPercentual,
+                        gerenciadorPontos.velocidadeMedia
+                        );
+                }
             }
         }
     }
